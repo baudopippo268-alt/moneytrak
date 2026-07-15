@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "MoneyTrack",
+    "slug": "moneytrack",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0E141F",
+    "splash": {
+      "image": "./icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0E141F"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.lorena.moneytrack"
+    },
+    "android": {
+      "package": "com.lorena.moneytrack",
+      "adaptiveIcon": {
+        "foregroundImage": "./icon.png",
+        "backgroundColor": "#0E141F"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "INCOLLA-QUI-IL-PROJECT-ID"
+      }
+    }
+  }
+}
